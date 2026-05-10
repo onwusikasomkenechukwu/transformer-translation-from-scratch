@@ -1,0 +1,73 @@
+{
+  "model_type": "transformer",
+  "parameter_count": 68732544,
+  "best_val_bleu": 0.0,
+  "test_bleu": 0.0,
+  "test_loss": 9.723975896835327,
+  "history": [
+    {
+      "epoch": 0.0,
+      "train_loss": 9.724843382835388,
+      "val_loss": 9.700305461883545,
+      "val_bleu": 0.0
+    }
+  ],
+  "dataset": {
+    "src_max": 836,
+    "src_p95": 79,
+    "src_p99": 134,
+    "tgt_max": 903,
+    "tgt_p95": 75,
+    "tgt_p99": 126,
+    "src_mean": 30.87,
+    "tgt_mean": 28.95,
+    "train_examples": 32,
+    "val_examples": 4,
+    "test_examples": 4,
+    "train_dropped": 0,
+    "val_dropped": 0,
+    "test_dropped": 0
+  },
+  "config": {
+    "batch_size": 4,
+    "num_epochs": 1,
+    "seq_len": 128,
+    "lang_src": "en",
+    "lang_tgt": "es",
+    "split_seed": 42,
+    "train_split": 0.8,
+    "val_split": 0.1,
+    "test_split": 0.1,
+    "tokenizer_type": "bpe",
+    "tokenizer_vocab_size": 16000,
+    "tokenizer_file": "tokenizer_{tokenizer_type}_{lang}.json",
+    "model_folder": "weights",
+    "artifact_folder": "artifacts",
+    "preload": null,
+    "label_smoothing": 0.1,
+    "warmup_steps": 4000,
+    "max_grad_norm": 1.0,
+    "beam_size": 2,
+    "use_amp": true,
+    "num_workers": 0,
+    "bucket_size_multiplier": 50,
+    "validation_examples": 2,
+    "max_train_examples": 32,
+    "max_eval_examples": 4,
+    "weight_decay": 0.0,
+    "model_type": "transformer",
+    "d_model": 512,
+    "num_layers": 6,
+    "num_heads": 8,
+    "dropout": 0.1,
+    "d_ff": 2048,
+    "lr": 1.0,
+    "adam_betas": [
+      0.9,
+      0.98
+    ],
+    "adam_eps": 1e-09,
+    "model_basename": "transformer_",
+    "experiment_name": "runs/transformer"
+  }
+}
