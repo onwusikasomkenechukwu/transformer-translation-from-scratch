@@ -108,7 +108,6 @@ tensorboard --logdir runs
 - `dataset.py`: tokenized dataset, dynamic padding, causal masks, bucketing
 - `train.py`: training, validation, BLEU eval, checkpointing, ablations
 - `translate.py`: single-sentence inference
-- `tests/test_model.py`: shape and causal-mask unit tests
 
 ## Attribution
 
